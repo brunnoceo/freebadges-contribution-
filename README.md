@@ -1,4 +1,4 @@
-# Freebadges Contribution
+# Freebadges & Contributions
 
 **Run GitHub achievement workflows and generate labeled contribution history from your browser.**
 
