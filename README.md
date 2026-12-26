@@ -131,3 +131,10 @@ The integrated calendar accepts a total of up to 6,000 commits across a custom i
 Galaxy Brain now accepts a user-selected, existing top-level answer in a Q&A Discussion in the selected repository, through GraphQL. The signed-in account must be authorized to accept it; credit belongs to the answer author. It does not fabricate discussions, replace another accepted answer, or guarantee achievement issuance. Use a classic token with Discussions write access.
 
 Pull Shark and Pair regression tests cover custom PR counts, coauthor trailers, squash merges, delayed mergeability, changed heads, and repository protections. These tests simulate API responses; live badge issuance is not verified.
+
+## Useful Links
+
+- [All Open-Source](https://brunnodev.store/#community)
+- [brunnodeveloper](https://github.com/brunnnodeveloper)
+- [Brazillian Services](https://brunnojob.tech/)
+- [Youtube](https://www.youtube.com/@brunnojob)
