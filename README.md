@@ -8,7 +8,7 @@
 
 ## Preview images
 
-### Connect both accounts
+### Connect one or two accounts
 
 ![Account connection and workflow navigation](docs/assets/preview-connect.jpg)
 
@@ -24,9 +24,9 @@
 
 ![Starstruck progress and GitHub profile programs](docs/assets/preview-highlights.jpg)
 
-**No installation.** Open the app, connect classic GitHub tokens from two different accounts, choose an owned repository and review the execution plan. For background Actions execution, select `repo` and `workflow` when creating the token. Choose the destination account before selecting its repository. For Pair, enter emails linked to both authenticated accounts; the app builds the `Co-authored-by` trailer automatically.
+**No installation.** Open the app, connect one classic GitHub token and optionally a second from a different account, choose an owned repository and review the execution plan. For background Actions execution, select `repo` and `workflow` when creating the token. Choose the destination account before selecting its repository. For Pair, enter emails linked to both authenticated accounts; the app builds the `Co-authored-by` trailer automatically.
 
-Four workflows: **Quickdraw · Pull Shark · Pair Extraordinaire · YOLO**. Seven achievement guides, live Starstruck milestone estimates, a contribution calendar and PT-BR / English support. Actions runs in your own private executor; direct-browser execution is also available.
+Five workflows: **Quickdraw · Pull Shark · Pair Extraordinaire · YOLO · Galaxy Brain**. Seven achievement guides, live Starstruck milestone estimates, a contribution calendar and PT-BR / English support. Actions runs in your own private executor; direct-browser execution is also available.
 
 GitHub controls badge eligibility and timing. Completed workflows confirm operations, not a guaranteed badge award. Synthetic contribution history is explicitly labeled.
 
@@ -46,10 +46,10 @@ Open the local URL printed in your terminal. Local preview is optional; the publ
 
 ## Use
 
-1. Create an expiring classic PAT in each of two different GitHub accounts. For **Actions**, select `repo` and `workflow`. Browser-only execution needs `public_repo` for public repositories or `repo` for private ones.
-2. Paste both tokens in the Pages application and authorize the session. Choose the destination account; the other account becomes its Pair co-author.
+1. Create an expiring classic PAT for your GitHub account. For **Actions**, select `repo` and `workflow`. Browser-only execution needs `public_repo` for public repositories or `repo` for private ones.
+2. Paste your token in the Pages application. One account supports Quickdraw, Pull Shark, YOLO, Galaxy Brain and the contribution calendar with a custom total. For Pair Extraordinaire, add a token from another account before authorizing the session. Either account can then be the destination.
 3. Select an owned, initialized, writable, non-fork repository. Quickdraw needs Issues enabled.
-4. Choose Quickdraw, Pull Shark, Pair Extraordinaire and/or YOLO. For Pull Shark, choose the exact positive integer PR count. For Pair, enter the main author’s and co-author’s linked emails, then inspect the generated trailer. Emails are commit metadata and are public in public repositories; the app cannot verify their account association.
+4. Choose Quickdraw, Pull Shark, Pair Extraordinaire, YOLO and/or Galaxy Brain. For Pull Shark, choose the exact positive integer PR count. For Pair, enter the main author’s and co-author’s linked emails, then inspect the generated trailer. Emails are commit metadata and are public in public repositories; the app cannot verify their account association.
 5. Review the plan and execution engine. **GitHub Actions** is the default. The alternative executes directly from the browser tab.
 6. Execute and inspect operation evidence. Actions continues after the tab closes; the direct-browser option requires the tab to stay open.
 
@@ -62,7 +62,7 @@ Open the local URL printed in your terminal. Local preview is optional; the publ
 
 The Actions executor belongs to the visitor and uses **that account's Actions quota**. The site owner's Pro subscription does not provide an unlimited runner service to visitors.
 
-Both tokens stay in browser memory until disconnect or tab closure; changing the destination account swaps their roles. Actions dispatch does not clear browser credentials, so another run can reuse the session. Actions mode additionally saves `CLASSIC_PAT` and, for Pair, `COAUTHOR_PAT` as encrypted secrets in the connected user's private executor. They are never stored in this public site repository, browser storage, workflow inputs, artifacts or application logs. The dashboard can remove the saved runner credentials after a completed execution. Tokens can also be revoked in GitHub settings. Closing the tab clears browser credentials; it does not remove Actions secrets or stop a submitted run.
+Connected tokens stay in browser memory until disconnect or tab closure; changing the destination account swaps their roles. Actions dispatch does not clear browser credentials, so another run can reuse the session. Actions mode additionally saves `CLASSIC_PAT` and, for Pair, `COAUTHOR_PAT` as encrypted secrets in the connected user's private executor. They are never stored in this public site repository, browser storage, workflow inputs, artifacts or application logs. The dashboard can remove the saved runner credentials after a completed execution. Tokens can also be revoked in GitHub settings. Closing the tab clears browser credentials; it does not remove Actions secrets or stop a submitted run.
 
 Secret encryption uses self-hosted TweetNaCl and libsodium-compatible sealed boxes. The installer checks executor files and refuses changed code or additional workflows before sending credentials. Actions checks that the token account, execution-plan owner and dispatch actor match. Pair also verifies the expected secondary identity before changing the target repository. Workflow code and repository rules remain visible and enforced.
 
@@ -81,7 +81,7 @@ Combined selections reuse PRs: all four use one issue and the chosen Pull Shark 
 
 ## Seven achievements and highlights
 
-Guides cover Quickdraw, Pull Shark, Pair Extraordinaire, YOLO, Galaxy Brain, Starstruck and Public Sponsor. Only the first four are automated. Starstruck uses the maximum stars on one owned public non-fork repository, with documented milestones of 16 / 128 / 512 / 4,096. It never sums or generates stars.
+Guides cover Quickdraw, Pull Shark, Pair Extraordinaire, YOLO, Galaxy Brain, Starstruck and Public Sponsor. Only the first five are automated. Starstruck uses the maximum stars on one owned public non-fork repository, with documented milestones of 16 / 128 / 512 / 4,096. It never sums or generates stars.
 
 Galaxy Brain needs accepted useful Q&A answers in eligible Discussions; achievements are disabled in GitHub's `community` organization. Public Sponsor requires GitHub Sponsors; external donations do not automatically qualify. Program highlights include Pro, Developer Program Member, Campus Expert, Security Bug Bounty Hunter, Security advisory credit and GitHub Star, with official links. Historical/experimental achievements are identified separately.
 
